@@ -13,3 +13,7 @@ https://collectd.org/documentation/manpages/collectd.conf.5.shtml
 Đặt ngưỡng cảnh báo trong Collectd
 
 http://www.kibinlabs.com/collectd-thresholds/
+
+Slide giới thiệu về Collectd cảnh báo
+
+https://www.netways.de/fileadmin/images/Events_Trainings/Events/OSMC/2015/Slides_2015/collectd_Thresholds_Plugin_and_Icinga_-_Florian_Forster.pdf
