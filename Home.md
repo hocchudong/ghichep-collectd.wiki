@@ -22,3 +22,7 @@ https://www.netways.de/fileadmin/images/Events_Trainings/Events/OSMC/2015/Slides
 Kiến trúc của graphite - collectd
 
 https://grey-boundary.io/the-architecture-of-clustering-graphite/
+
+Tích hợp cảnh báo trong graphite với seyren
+
+https://github.com/scobal/seyren
