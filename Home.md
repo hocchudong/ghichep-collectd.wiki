@@ -23,6 +23,7 @@ Kiến trúc của graphite - collectd
 
 https://grey-boundary.io/the-architecture-of-clustering-graphite/
 
-Tích hợp cảnh báo trong graphite với seyren
+Tích hợp cảnh báo trong graphite với 
 
 https://github.com/scobal/seyren
+https://github.com/klen/graphite-beacon
