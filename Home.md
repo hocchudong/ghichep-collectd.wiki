@@ -30,5 +30,5 @@ https://github.com/scobal/seyren
 https://github.com/klen/graphite-beacon
 
 
-Graphite và monit
+Graphite và monit (có phần các thủ thuật trong graphite quan trọng)
 http://blog.gingerlime.com/2013/graphite-alerts-with-monit/
