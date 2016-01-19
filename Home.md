@@ -28,3 +28,7 @@ Tích hợp cảnh báo trong graphite với
 https://github.com/scobal/seyren
 
 https://github.com/klen/graphite-beacon
+
+
+Graphite và monit
+http://blog.gingerlime.com/2013/graphite-alerts-with-monit/
